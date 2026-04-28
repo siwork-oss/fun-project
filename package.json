@@ -1,0 +1,7 @@
+{
+  "name": "api-gateway-service",
+  "version": "1.0.0",
+  "description": "Simple API request forwarding service",
+  "private": true,
+  "license": "MIT"
+}
