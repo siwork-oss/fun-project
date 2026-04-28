@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "name": "api-gateway-service",
+  "functions": {
+    "api/forward.js": {
+      "memory": 128,
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/forward" }
+  ],
+  "trailingSlash": false
+}
